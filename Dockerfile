@@ -1,4 +1,4 @@
-FROM docker.io/library/rust:1.100.1-slim-trixie@sha256:b8045c47a5ba54672e6385f68219693b246593369c73d6c77396e464aae9c128 AS build
+FROM docker.io/library/rust:1.100.1-slim-trixie@sha256:2dcae5f6b8f712a0701afecfd47bffbfed808e1ed79010ef8b0df4e8dd8ee3e7 AS build
 
 RUN apt-get update && apt-get install -y --no-install-recommends build-essential cmake git libclang-dev perl && rm -rf /var/lib/apt/lists/*
 
